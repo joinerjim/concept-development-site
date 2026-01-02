@@ -1,0 +1,32 @@
+// Simple helpers: active nav highlight + gallery lightbox
+(function () {
+  // Active nav link
+  const path = location.pathname.split("/").pop() || "index.html";
+  document.querySelectorAll(".nav-links a").forEach(a => {
+    if (a.getAttribute("href") === path) a.classList.add("active");
+  });
+
+  // Gallery lightbox (click image)
+  const tiles = document.querySelectorAll("[data-lightbox]");
+  if (!tiles.length) return;
+
+  const overlay = document.createElement("div");
+  overlay.style.cssText = `
+    position:fixed; inset:0; background:rgba(0,0,0,.75);
+    display:none; align-items:center; justify-content:center;
+    padding:24px; z-index:9999;
+  `;
+  const img = document.createElement("img");
+  img.style.cssText = "max-width:min(1000px, 96vw); max-height:86vh; border-radius:16px; box-shadow:0 20px 60px rgba(0,0,0,.55);";
+  overlay.appendChild(img);
+  overlay.addEventListener("click", () => overlay.style.display = "none");
+  document.body.appendChild(overlay);
+
+  tiles.forEach(t => {
+    t.addEventListener("click", () => {
+      const src = t.getAttribute("data-lightbox");
+      img.src = src;
+      overlay.style.display = "flex";
+    });
+  });
+})();

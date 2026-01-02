@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Blog | Concept Development Yorkshire Ltd</title>
+  <meta name="description" content="Updates, tips and project notes from Concept Development Yorkshire Ltd." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="index.html">
+        <span class="logo" aria-hidden="true"></span>
+        <span>Concept Development Yorkshire Ltd</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="blog.html">Blog</a>
+        <a class="btn small" href="tel:01723862808">Call 01723 862808</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section">
+      <h1 class="h1" style="font-size:clamp(28px,3.2vw,40px);">Blog</h1>
+      <p class="lead">Short updates, guidance, and recent work. Add new posts by copying a post block below.</p>
+
+      <div class="notice">
+        Want a “real blog” where you can post without editing HTML? Tell me what platform you prefer (WordPress.com / Wix / Squarespace / Webflow) and I’ll set it up as a free plan layout.
+      </div>
+
+      <hr class="line" />
+
+      <article class="post">
+        <h2 style="margin:0;">Planning an extension: 5 quick things to check</h2>
+        <time datetime="2026-01-02">2 January 2026</time>
+        <p>
+          Before you start: confirm access, budget range, what rooms you want to improve, heating/insulation approach,
+          and how you’ll keep the house usable during works. A short site visit helps clarify everything early.
+        </p>
+      </article>
+
+      <article class="post" style="margin-top:14px;">
+        <h2 style="margin:0;">Loft conversion basics: head height & stairs</h2>
+        <time datetime="2025-12-10">10 December 2025</time>
+        <p>
+          Most loft projects hinge on head height, structure, and a sensible stair position.
+          If you’re unsure, share a few photos and we can advise what’s realistic.
+        </p>
+      </article>
+
+      <article class="post" style="margin-top:14px;">
+        <h2 style="margin:0;">Kitchen upgrades that change the feel of a home</h2>
+        <time datetime="2025-11-18">18 November 2025</time>
+        <p>
+          Better lighting, smart storage, and clean joinery finishes make a kitchen feel premium without going overboard.
+          We can handle fitting and the joinery details that pull it together.
+        </p>
+      </article>
+
+      <hr class="line" />
+
+      <div class="card">
+        <h2>Get in touch</h2>
+        <p class="small">Call <a href="tel:01723862808">01723 862808</a> or use the enquiry section on the home page.</p>
+        <a class="btn primary" href="index.html#quote">Request a quote</a>
+      </div>
+    </section>
+
+    <section class="footer">
+      <div class="container" style="padding:0">
+        <div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;">
+          <span>© <span id="y"></span> Concept Development Yorkshire Ltd</span>
+          <span>Phone: <a href="tel:01723862808">01723 862808</a></span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    document.getElementById("y").textContent = new Date().getFullYear();
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+concept-development-website/
+  index.html
+  blog.html
+  gallery.html
+  styles.css
+  script.js
+  /images
+    (put your photos here later)

@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gallery | Concept Development Yorkshire Ltd</title>
+  <meta name="description" content="Project gallery for Concept Development Yorkshire Ltd — extensions, loft conversions, kitchens, and joinery." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="index.html">
+        <span class="logo" aria-hidden="true"></span>
+        <span>Concept Development Yorkshire Ltd</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="blog.html">Blog</a>
+        <a class="btn small" href="tel:01723862808">Call 01723 862808</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section">
+      <h1 class="h1" style="font-size:clamp(28px,3.2vw,40px);">Project gallery</h1>
+      <p class="lead">Add your own photos in the <strong>/images</strong> folder and update the filenames below.</p>
+
+      <div class="notice">
+        <strong style="color:var(--text);">How to add photos:</strong>
+        Put photos into <code>/images</code> and rename the <code>src</code> values below (example: <code>images/kitchen-1.jpg</code>).
+      </div>
+
+      <hr class="line" />
+
+      <div class="gallery" aria-label="Gallery grid">
+        <!-- Replace these placeholder images with your own -->
+        <div class="tile" data-lightbox="https://images.unsplash.com/photo-1501183638710-841dd1904471?auto=format&fit=crop&w=1600&q=70">
+          <img alt="Extension project example" src="https://images.unsplash.com/photo-1501183638710-841dd1904471?auto=format&fit=crop&w=1200&q=70" />
+          <div class="meta"><strong>Extension</strong><span>Before/after available on request</span></div>
+        </div>
+
+        <div class="tile" data-lightbox="https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=1600&q=70">
+          <img alt="Kitchen project example" src="https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=1200&q=70" />
+          <div class="meta"><strong>Kitchen</strong><span>Fit, joinery & finishing</span></div>
+        </div>
+
+        <div class="tile" data-lightbox="https://images.unsplash.com/photo-1560448204-603b3fc33ddc?auto=format&fit=crop&w=1600&q=70">
+          <img alt="Loft conversion example" src="https://images.unsplash.com/photo-1560448204-603b3fc33ddc?auto=format&fit=crop&w=1200&q=70" />
+          <div class="meta"><strong>Loft conversion</strong><span>Insulation, dormers, rooms</span></div>
+        </div>
+
+        <div class="tile" data-lightbox="https://images.unsplash.com/photo-1502005097973-6a7082348e28?auto=format&fit=crop&w=1600&q=70">
+          <img alt="Joinery example" src="https://images.unsplash.com/photo-1502005097973-6a7082348e28?auto=format&fit=crop&w=1200&q=70" />
+          <div class="meta"><strong>Joinery</strong><span>Trim work & carpentry</span></div>
+        </div>
+
+        <div class="tile" data-lightbox="https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=1600&q=70">
+          <img alt="Interior renovation example" src="https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=1200&q=70" />
+          <div class="meta"><strong>Renovation</strong><span>Plastering, finishing</span></div>
+        </div>
+
+        <div class="tile" data-lightbox="https://images.unsplash.com/photo-1523413651479-597eb2da0ad6?auto=format&fit=crop&w=1600&q=70">
+          <img alt="Construction detail example" src="https://images.unsplash.com/photo-1523413651479-597eb2da0ad6?auto=format&fit=crop&w=1200&q=70" />
+          <div class="meta"><strong>Build detail</strong><span>Quality materials & fit</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="footer">
+      <div class="container" style="padding:0">
+        <div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;">
+          <span>© <span id="y"></span> Concept Development Yorkshire Ltd</span>
+          <span>Phone: <a href="tel:01723862808">01723 862808</a></span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    document.getElementById("y").textContent = new Date().getFullYear();
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>
